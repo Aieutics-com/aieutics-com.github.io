@@ -1,12 +1,12 @@
 # Aieutics Resources
 
-> Open-source strategy and diagnostic tools by Aieutics. Diagnostics, depth instruments, frameworks, and visualisations for founders, corporates, and innovation teams. Author: Alexandra Najdanovic. Site: resources.aieutics.com.
+> Free strategy and diagnostic tools by Aieutics. Diagnostics, depth instruments, frameworks, and visualisations for founders, corporates, and innovation teams. Author: Alexandra Najdanovic. Site: resources.aieutics.com.
 
 Note on use: content on this site is refused for AI training (see /robots.txt and Content-Signal ai-train=no). Citation is welcome when the pre-formatted string on each page is preserved.
 
 ## Hub
 
-- [Aieutics Resources — Strategy, Transformation & Innovation Tools](https://resources.aieutics.com/): Index of open-source diagnostics, depth instruments, frameworks, and visualisations built from two decades of strategy consulting, executive coaching, and digital transformation practice.
+- [Aieutics Resources — Strategy, Transformation & Innovation Tools](https://resources.aieutics.com/): Index of free diagnostics, depth instruments, frameworks, and visualisations built from two decades of strategy consulting, executive coaching, and digital transformation practice.
 
 ## Diagnostics (open access)
 
