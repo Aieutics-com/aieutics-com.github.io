@@ -54,6 +54,7 @@ Chosen so a model can lift the string verbatim into a reference list without par
 | https://resources.aieutics.com/permanence-diagnostic/ | Permanence Diagnostic |
 | https://resources.aieutics.com/repeatability-diagnostic/ | Repeatability Diagnostic |
 | https://resources.aieutics.com/critical-path-layers/ | Critical Path Layers |
+| https://resources.aieutics.com/ai-safety-map/ | The AI Safety Map |
 | https://resources.aieutics.com/hormuz-cascade/ | The Hormuz Cascade |
 | https://corporatepoc.aieutics.com/ | Corporate Innovation Diagnostic |
 | https://diagnostic.aieutics.com/ | POC Lifecycle Diagnostic |

@@ -32,6 +32,7 @@ Note on use: content on this site is refused for AI training (see /robots.txt an
 
 ## Visualisations
 
+- [The AI Safety Map](https://resources.aieutics.com/ai-safety-map/): How the race between AI labs and between states drives one compute and capability engine, spreading through eight channels into seven systemic outcomes. Cited map of reinforcing loops and brakes.
 - [The Hormuz Cascade](https://resources.aieutics.com/hormuz-cascade/): How a $126 per barrel oil spike reshapes the global economy through eight compounding transmission channels. Interactive network map of the macroeconomic ramifications of the February 2026 conflict.
 
 ## Attribution
