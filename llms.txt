@@ -34,6 +34,7 @@ Note on use: content on this site is refused for AI training (see /robots.txt an
 
 - [The AI Safety Map](https://resources.aieutics.com/ai-safety-map/): How the race between AI labs and between states drives one compute and capability engine, spreading through eight channels into seven systemic outcomes. Cited map of reinforcing loops and brakes.
 - [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): Companion to The AI Safety Map. A one-page canvas for funders and programme teams to screen AI safety initiatives for aimed impact, upstream conditions and downstream effects.
+- [AI Safety Search Topics](https://resources.aieutics.com/ai-safety-map/search-topics/): Companion to The AI Safety Map. How each card of the map shows up in UK Google searches, November 2022 to October 2026, with brand searches removed. Search data from Google Keyword Planner.
 - [The Hormuz Cascade](https://resources.aieutics.com/hormuz-cascade/): How a $126 per barrel oil spike reshapes the global economy through eight compounding transmission channels. Interactive network map of the macroeconomic ramifications of the February 2026 conflict.
 
 ## Attribution
