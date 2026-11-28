@@ -29,11 +29,11 @@ Note on use: content on this site is refused for AI training (see /robots.txt an
 - [Critical Path Layers](https://resources.aieutics.com/critical-path-layers/): Five sequenced acts of diagnostic work, each with a gate. A strategy framework for decisions taken under speed and uncertainty. The current, single-track model; supersedes the earlier Startup and Corporate editions.
 - [Critical Path Layers — Startups and Scaleup Edition](https://aieutics-com.github.io/critical-path-startups/): Seven layered dependencies that determine whether a startup moves from idea to sustainable growth. Sequenced diagnostic for founders and their leadership.
 - [Critical Path Layers — Corporate Innovation Edition](https://aieutics-com.github.io/critical-path-corporate/): The corporate variant, adapted for corporate innovators navigating governance, internal dependencies, and scaling within large organisations.
+- [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): Companion to The AI Safety Map. A one-page canvas for funders and programme teams to screen AI safety initiatives for aimed impact, upstream conditions and downstream effects.
 
 ## Visualisations
 
 - [The AI Safety Map](https://resources.aieutics.com/ai-safety-map/): How the race between AI labs and between states drives one compute and capability engine, spreading through eight channels into seven systemic outcomes. Cited map of reinforcing loops and brakes.
-- [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): Companion to The AI Safety Map. A one-page canvas for funders and programme teams to screen AI safety initiatives for aimed impact, upstream conditions and downstream effects.
 - [UK Interest Map (Search and YouTube)](https://resources.aieutics.com/ai-safety-map/uk-interest-map/): Companion to The AI Safety Map. How each card of the map shows up in UK Google searches (November 2022 to October 2026) and on YouTube, with brand searches and low-volume phrases removed.
 - [The Hormuz Cascade](https://resources.aieutics.com/hormuz-cascade/): How a $126 per barrel oil spike reshapes the global economy through eight compounding transmission channels. Interactive network map of the macroeconomic ramifications of the February 2026 conflict.
 
