@@ -37,6 +37,10 @@ Note on use: content on this site is refused for AI training (see /robots.txt an
 - [AI Safety | UK Interest Map (Search and YouTube)](https://resources.aieutics.com/ai-safety-map/uk-interest-map/): Companion to The AI Safety Map. How each card of the map shows up in UK Google searches (November 2022 to October 2026) and on YouTube, with brand searches and low-volume phrases removed.
 - [The Hormuz Cascade](https://resources.aieutics.com/hormuz-cascade/): How a $126 per barrel oil spike reshapes the global economy through eight compounding transmission channels. Interactive network map of the macroeconomic ramifications of the February 2026 conflict.
 
+## Services
+
+- [Interest Map](https://resources.aieutics.com/interest-map/): A paid report for small service businesses. Measures how people search for what they offer over four years of UK Google searches, what they meet on Google and YouTube, and turns it into changes to test. From £750; enquiry form at /interest-map/enquiry/.
+
 ## Attribution
 
 All content authored by Alexandra Najdanovic (Aieutics). Citation format used on each page:
