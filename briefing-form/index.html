@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aieutics: briefing form</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://resources.aieutics.com/briefing-form/">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Almarai:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#1a1a1a;--light:#fafafa;--grey:#6b6b6b;--line:#e5e5e5;--orange:#FF5F1F;--o-soft:#FFE0D0;--o-vsoft:#FFF3EC;
+--h:'Libre Baskerville',Georgia,serif;--b:'Almarai',Georgia,serif;--m:'IBM Plex Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--light);color:var(--dark);font:15px/1.55 var(--b)}
+.page{max-width:760px;margin:0 auto;padding:20px 20px 48px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px}
+header img{height:36px;border-radius:8px}
+.mono,label .opt,.hint,legend .n{font-family:var(--m);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--grey)}
+h1{font:700 27px/1.3 var(--h);margin:22px 0 8px}
+.lede{margin:0 0 18px}
+.lede b{font-weight:700}
+fieldset{min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px 8px;margin:0 0 14px}
+legend{float:left;width:100%;padding:0;margin:0 0 14px;font:700 13px/1.3 var(--h);text-transform:uppercase;letter-spacing:.12em;color:var(--orange)}
+legend .n{display:block;margin-bottom:4px}
+fieldset>*:nth-child(2){clear:both}
+.f{margin:0 0 16px}
+.row>*,.checks>*{min-width:0}.row{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+label.l{display:block;font-weight:700;font-size:14px;margin:0 0 5px}
+label .opt{margin-left:6px;font-weight:400;text-transform:none;letter-spacing:0}
+.hint{display:block;text-transform:none;letter-spacing:0;font-size:11.5px;margin:-2px 0 6px}
+input[type=text],input[type=email],input[type=tel],input[type=url],textarea,select{width:100%;font:15px/1.4 var(--b);color:var(--dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px var(--o-vsoft)}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.checks label{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;cursor:pointer;min-height:44px}
+.checks label:hover{border-color:#cfcfcf}
+.checks input{margin-top:3px;accent-color:var(--orange)}
+.checks label:has(input:checked){border-color:var(--orange);background:var(--o-vsoft)}
+.tag{font-family:var(--m);font-size:10px;color:var(--grey);margin-left:auto;white-space:nowrap}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;margin:4px 0 18px}
+.consent input{margin-top:4px;accent-color:var(--orange)}
+.hp{position:absolute;left:-9999px}
+button{background:var(--orange);color:#fff;border:0;font:700 16px var(--h);border-radius:12px;padding:14px 26px;min-height:48px;cursor:pointer;box-shadow:0 0 15px rgba(255,95,31,.2);transition:all .3s ease}
+button:hover{box-shadow:0 0 30px rgba(255,95,31,.3);transform:scale(1.02)}
+button[disabled]{opacity:.6;cursor:wait;transform:none}
+.ferr{display:block;color:#b3261e;font-size:13px;margin:5px 0 0}input.bad{border-color:#b3261e}.err{color:#b3261e;font-size:13.5px;margin:10px 0 0}
+.done{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px}
+.done h2{font:700 22px/1.3 var(--h);margin:0 0 8px}
+footer{margin-top:28px;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:620px){.row,.checks{grid-template-columns:1fr}h1{font-size:23px}fieldset{padding:16px 16px 4px}}
+
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 12px}
+details[open]{border-color:#cfcfcf}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 22px;min-height:44px;border-radius:12px}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:none;box-shadow:0 0 0 3px var(--o-soft)}
+summary:hover{background:var(--o-vsoft)}
+summary .t{flex:1;min-width:0}
+summary h2{font:700 16px/1.35 var(--h);margin:0}
+summary .d{display:block;font-size:13.5px;color:var(--grey);margin-top:2px}
+summary .n{font:500 12px var(--m);color:var(--grey)}
+summary .need{font:500 11px var(--m);color:var(--grey);white-space:nowrap}
+summary::after{content:"";width:9px;height:9px;flex:none;border-right:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(45deg);margin:-4px 4px 0 2px;transition:transform .2s}
+details[open]>summary::after{transform:rotate(225deg);margin-top:5px}
+.in{padding:6px 22px 18px}
+.grp{border:0;padding:0;margin:0 0 16px;background:none;border-radius:0}
+.grp legend{float:none;font:700 14px/1.4 var(--b);text-transform:none;letter-spacing:0;color:var(--dark);margin:0 0 6px}
+.c3{grid-template-columns:1fr 1fr 1fr}
+.next{background:#fff;color:var(--dark);border:1px solid var(--dark);box-shadow:none;font-size:14px;padding:10px 18px;min-height:44px}
+.next:hover{box-shadow:none;background:var(--o-vsoft);transform:none}
+.consent{margin-top:18px}
+@media(max-width:620px){.c3{grid-template-columns:1fr}summary{padding:14px 16px}.in{padding:4px 16px 16px}}</style></head><body><div class="page">
+<header><a href="https://resources.aieutics.com/"><img src="../interest-map/aieutics-logo.svg" alt="Aieutics resources"></a><span class="mono">Interest Map · Competition Map</span></header>
+<div id="intro"><h1>Briefing form</h1>
+<p class="lede">Three short boxes to help me prepare for our first conversation. <b>I reply by email to set up a 30-minute call</b>, where we agree your brief and choose the report that suits you.</p></div>
+<form id="enq" novalidate>
+<details open><summary><span class="n">1</span><span class="t"><h2>About you</h2><span class="d">Your name and how to reach you</span></span><span class="need">required</span></summary><div class="in"><div class="row"><div class="f"><label class="l" for="name">Your name<span class="opt">required</span></label><input type="text" id="name" name="name" required autocomplete="name"></div><div class="f"><label class="l" for="email">Email<span class="opt">required</span></label><input type="email" id="email" name="email" required autocomplete="email" spellcheck="false"><span class="ferr" id="email-err" hidden></span></div></div><div class="row"><div class="f"><label class="l" for="business">Business name<span class="opt">required</span></label><input type="text" id="business" name="business" required autocomplete="organization"></div><div class="f"><label class="l" for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="07700 900123 or +44 …"><span class="ferr" id="phone-err" hidden></span></div></div><div class="row"><div class="f"><label class="l" for="source">How you heard about me</label><select id="source" name="source"><option value="">Choose one</option><option>A recommendation</option><option>Google search</option><option>Instagram or Facebook</option><option>LinkedIn</option><option>An event</option><option>Other</option></select></div><div class="f"><label class="l" for="referrer">Name of the person who recommended me</label><input type="text" id="referrer" name="referrer" autocomplete="off" placeholder="If someone did"></div></div><button type="button" class="next">Continue</button></div></details>
+<details><summary><span class="n">2</span><span class="t"><h2>Your business</h2><span class="d">What you offer, where, and your main pages</span></span><span class="need">required</span></summary><div class="in"><div class="f"><label class="l" for="offer">What you offer<span class="opt">required</span></label><span class="hint" id="offer-h">Your main services, events or products, in the words you use today.</span><textarea id="offer" name="offer" aria-describedby="offer-h" required></textarea></div><div class="f"><label class="l" for="area">Where you work or want to reach people<span class="opt">required</span></label><span class="hint" id="area-h">Towns, cities or areas, or online.</span><input type="text" id="area" name="area" aria-describedby="area-h" required></div><div class="f"><label class="l" for="pages">Your website and social pages</label><span class="hint" id="pages-h">Links or names. The ones you use most are enough.</span><textarea id="pages" name="pages" aria-describedby="pages-h"></textarea></div><button type="button" class="next">Continue</button></div></details>
+<details><summary><span class="n">3</span><span class="t"><h2>What you would like to know</h2><span class="d">The report you are interested in, and your main question</span></span><span class="need">optional</span></summary><div class="in"><fieldset class="grp"><legend>Which report are you interested in?</legend><div class="checks "><label><input type="radio" name="report" value="Interest Map: what people search for on Google">Interest Map: what people search for on Google</label><label><input type="radio" name="report" value="Competition Map: what competitors advertise on Facebook and Instagram">Competition Map: what competitors advertise on Facebook and Instagram</label><label><input type="radio" name="report" value="Both">Both</label><label><input type="radio" name="report" value="Not sure yet">Not sure yet</label></div></fieldset><fieldset class="grp"><legend>Do you advertise on Facebook or Instagram?</legend><div class="checks c3"><label><input type="radio" name="ads_status" value="Yes, now">Yes, now</label><label><input type="radio" name="ads_status" value="In the past">In the past</label><label><input type="radio" name="ads_status" value="Not yet">Not yet</label></div></fieldset><div class="f"><label class="l" for="question">What would you most like to find out or decide?</label><span class="hint" id="question-h">Example: what to call a new class, or where to advertise first.</span><textarea id="question" name="question" aria-describedby="question-h"></textarea></div><div class="f"><label class="l" for="timing">When you would like it</label><select id="timing" name="timing"><option value="">Choose one</option><option>Within a month</option><option>In one to three months</option><option>Just exploring</option></select></div></div></details>
+<input class="hp" type="text" name="website_confirm" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="consent"><input type="checkbox" id="consent" name="consent" value="yes" required><span>Your answers are emailed to Aieutics to reply to you and prepare your brief. They are not shared or used for marketing.</span></label>
+<button type="submit" id="send">Send</button>
+<p class="err" id="err" role="alert" hidden></p>
+</form>
+<div class="done" id="done" role="status"><p class="mono" style="margin:0 0 8px">Received</p><h2>Thank you. I will reply by email.</h2>
+<p style="margin:0">I will suggest times for a 30-minute call to agree your brief and choose the report that suits you. If you think of anything else, reply to that email.</p></div>
+<footer><span class="mono">Prepared by Aieutics · London</span><span class="mono"><a href="https://aieutics.com" style="color:inherit;text-decoration:none">aieutics.com</a></span></footer>
+</div><script>
+// Vercel function in landing-pages/interest-map/api/enquiry.js; it emails each form to Aieutics.
+const ENDPOINT = "https://aieutics-interest-map.vercel.app/api/enquiry";
+const form = document.getElementById("enq"), err = document.getElementById("err"), btn = document.getElementById("send");
+
+// The landing page a visitor comes from selects the report: ?report=interest or ?report=competition
+const want = new URLSearchParams(location.search).get("report");
+if (want) form.querySelectorAll('[name=report]').forEach(x => { if (x.value.toLowerCase().startsWith(want + " map")) x.checked = true; });
+
+// Expandable sections: Continue opens the next one; an error opens the section it is in.
+const reveal = el => { const d = el.closest("details"); if (d) d.open = true; el.focus(); };
+document.querySelectorAll(".next").forEach(b => b.addEventListener("click", () => {
+  const d = b.closest("details"), n = d.nextElementSibling;
+  d.open = false; n.open = true; n.querySelector("summary").focus({preventScroll: true}); n.scrollIntoView({block: "start"});
+}));
+
+// Email: one @, a dot in the domain, no spaces, and a nudge for common misspelt domains.
+const TYPOS = {"gmial.com":"gmail.com","gmai.com":"gmail.com","gmail.co":"gmail.com","gnail.com":"gmail.com","gmail.con":"gmail.com",
+  "hotmial.com":"hotmail.com","hotmail.co":"hotmail.co.uk","hotmai.co.uk":"hotmail.co.uk","outlok.com":"outlook.com","yahoo.co":"yahoo.co.uk",
+  "icloud.co":"icloud.com","iclod.com":"icloud.com","btinternet.co":"btinternet.com","live.co":"live.co.uk"};
+function checkEmail(v){
+  v = v.trim().toLowerCase();
+  if (!v) return "Please add your email address.";
+  if (!/^[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*\.[a-z]{2,}$/.test(v) || v.includes(".."))
+    return "This does not look like an email address. Please check it.";
+  const d = v.split("@")[1];
+  if (TYPOS[d]) return "Did you mean " + v.split("@")[0] + "@" + TYPOS[d] + "?";
+  return "";
+}
+// Phone (optional): UK numbers 0 plus 10 digits, or +44 plus 10; other countries + and 8 to 15 digits.
+function checkPhone(v){
+  v = v.trim(); if (!v) return "";
+  if (!/^[+0-9 ()\-.]+$/.test(v)) return "Please use digits only, with an optional + at the start.";
+  const d = v.replace(/[ ()\-.]/g, "");
+  if (/^\+44/.test(d)) return /^\+44[1-9][0-9]{9}$/.test(d.replace(/^\+440/, "+44")) ? "" : "A UK number has 10 digits after +44.";
+  if (/^\+/.test(d)) return /^\+[1-9][0-9]{7,14}$/.test(d) ? "" : "Please check the number and country code.";
+  if (/^00/.test(d)) return /^00[1-9][0-9]{7,14}$/.test(d) ? "" : "Please check the number and country code.";
+  return /^0[1-9][0-9]{9}$/.test(d) ? "" : "A UK number has 11 digits starting with 0, for example 07700 900123.";
+}
+function show(id, msg){
+  const el = document.getElementById(id), e = document.getElementById(id + "-err");
+  e.textContent = msg; e.hidden = !msg; el.classList.toggle("bad", !!msg); el.setAttribute("aria-invalid", msg ? "true" : "false");
+  if (msg) el.setAttribute("aria-describedby", id + "-err"); else el.removeAttribute("aria-describedby");
+  return !msg;
+}
+form.email.addEventListener("blur", () => form.email.value.trim() && show("email", checkEmail(form.email.value)));
+form.phone.addEventListener("blur", () => show("phone", checkPhone(form.phone.value)));
+form.email.addEventListener("input", () => form.email.classList.contains("bad") && show("email", checkEmail(form.email.value)));
+form.phone.addEventListener("input", () => form.phone.classList.contains("bad") && show("phone", checkPhone(form.phone.value)));
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault(); err.hidden = true;
+  const missing = [...form.querySelectorAll("[required]")].filter(el => el.type === "checkbox" ? !el.checked : !el.value.trim());
+  if (missing.length) { err.textContent = "Please fill in: " + missing.map(el => el.id === "consent" ? "the consent box" : form.querySelector(`label[for=${el.id}]`).firstChild.textContent.trim()).join(", ") + "."; err.hidden = false; reveal(missing[0]); return; }
+  const okE = show("email", checkEmail(form.email.value)), okP = show("phone", checkPhone(form.phone.value));
+  if (!okE || !okP) { reveal(okE ? form.phone : form.email); return; }
+  form.email.value = form.email.value.trim().toLowerCase();
+  const fd = new FormData(form), data = new URLSearchParams();
+  for (const k of new Set(fd.keys())) data.append(k, fd.getAll(k).join("; "));
+  data.append("submitted_at", new Date().toISOString());
+  btn.disabled = true; btn.textContent = "Sending";
+  try {
+    const r = await fetch(ENDPOINT, { method: "POST", body: data });
+    if (!r.ok) throw new Error("status " + r.status);
+    form.style.display = "none"; document.getElementById("intro").style.display = "none";
+    document.getElementById("done").style.display = "block"; window.scrollTo(0, 0);
+  } catch (x) {
+    err.textContent = "The form could not be sent. Please email alexandra@aieutics.com instead."; err.hidden = false;
+    btn.disabled = false; btn.textContent = "Send";
+  }
+});
+</script></body></html>
