@@ -2,74 +2,93 @@
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aieutics: briefing form</title>
 <meta name="robots" content="noindex"><link rel="canonical" href="https://resources.aieutics.com/briefing-form/">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Almarai:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--dark:#1a1a1a;--light:#fafafa;--grey:#6b6b6b;--line:#e5e5e5;--orange:#FF5F1F;--o-soft:#FFE0D0;--o-vsoft:#FFF3EC;
---h:'Libre Baskerville',Georgia,serif;--b:'Almarai',Georgia,serif;--m:'IBM Plex Mono',monospace}
+/* Neon Photocopy: orange, black and white only */
 *{box-sizing:border-box}
-body{margin:0;background:var(--light);color:var(--dark);font:15px/1.55 var(--b)}
-.page{max-width:760px;margin:0 auto;padding:20px 20px 48px}
-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px}
-header img{height:36px;border-radius:8px}
-.mono,label .opt,.hint,legend .n{font-family:var(--m);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--grey)}
-h1{font:700 27px/1.3 var(--h);margin:22px 0 8px}
-.lede{margin:0 0 18px}
-.lede b{font-weight:700}
-fieldset{min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px 8px;margin:0 0 14px}
-legend{float:left;width:100%;padding:0;margin:0 0 14px;font:700 13px/1.3 var(--h);text-transform:uppercase;letter-spacing:.12em;color:var(--orange)}
-legend .n{display:block;margin-bottom:4px}
-fieldset>*:nth-child(2){clear:both}
-.f{margin:0 0 16px}
-.row>*,.checks>*{min-width:0}.row{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-label.l{display:block;font-weight:700;font-size:14px;margin:0 0 5px}
-label .opt{margin-left:6px;font-weight:400;text-transform:none;letter-spacing:0}
-.hint{display:block;text-transform:none;letter-spacing:0;font-size:11.5px;margin:-2px 0 6px}
-input[type=text],input[type=email],input[type=tel],input[type=url],textarea,select{width:100%;font:15px/1.4 var(--b);color:var(--dark);background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
-textarea{min-height:84px;resize:vertical}
-input:focus,textarea:focus,select:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px var(--o-vsoft)}
-.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.checks label{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;cursor:pointer;min-height:44px}
-.checks label:hover{border-color:#cfcfcf}
-.checks input{margin-top:3px;accent-color:var(--orange)}
-.checks label:has(input:checked){border-color:var(--orange);background:var(--o-vsoft)}
-.tag{font-family:var(--m);font-size:10px;color:var(--grey);margin-left:auto;white-space:nowrap}
-.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;margin:4px 0 18px}
-.consent input{margin-top:4px;accent-color:var(--orange)}
-.hp{position:absolute;left:-9999px}
-button{background:var(--orange);color:#fff;border:0;font:700 16px var(--h);border-radius:12px;padding:14px 26px;min-height:48px;cursor:pointer;box-shadow:0 0 15px rgba(255,95,31,.2);transition:all .3s ease}
-button:hover{box-shadow:0 0 30px rgba(255,95,31,.3);transform:scale(1.02)}
-button[disabled]{opacity:.6;cursor:wait;transform:none}
-.ferr{display:block;color:#b3261e;font-size:13px;margin:5px 0 0}input.bad{border-color:#b3261e}.err{color:#b3261e;font-size:13.5px;margin:10px 0 0}
-.done{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px}
-.done h2{font:700 22px/1.3 var(--h);margin:0 0 8px}
-footer{margin-top:28px;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
-@media(max-width:620px){.row,.checks{grid-template-columns:1fr}h1{font-size:23px}fieldset{padding:16px 16px 4px}}
-
-details{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 12px}
-details[open]{border-color:#cfcfcf}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 22px;min-height:44px;border-radius:12px}
+:root{--o:#FF5F1F;--k:#101010;--w:#fff;--serif:'Libre Baskerville',Georgia,serif;--sans:'Almarai',Arial,sans-serif}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.55 var(--sans);color:var(--k);background:var(--w)}
+h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;margin:0;text-wrap:balance}p{margin:0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--k);outline-offset:4px}
+.page{display:grid;grid-template-columns:minmax(340px,38vw) minmax(0,1fr);min-height:100vh;background:linear-gradient(var(--o),var(--o)) 0 0/max(340px,38vw) 100% no-repeat}
+/* left: orange panel with the mark */
+.side{position:sticky;top:0;height:100vh;min-height:560px;background:var(--o) url(../interest-map/hero-interest-map.png) right bottom/auto min(54vh,38vw) no-repeat;padding:30px clamp(24px,3.2vw,52px)}
+header{display:flex;align-items:center;gap:16px}
+header a{display:block;line-height:0;flex:none}header img{width:60px;height:60px;object-fit:contain;mix-blend-mode:multiply}
+header .mono{background:var(--k);color:var(--w);font:700 16px/1.45 var(--serif);padding:4px 12px}
+h1{font-size:clamp(34px,3.7vw,56px);line-height:1.1;letter-spacing:-.03em;margin:clamp(24px,5vh,52px) 0 16px}
+.lede{max-width:430px}
+/* right: the form */
+.main{display:flex;flex-direction:column;padding:clamp(28px,4.5vw,64px) clamp(24px,5vw,80px) 0}
+form,.done{width:100%;max-width:820px}
+.mono{font:700 15px/1.4 var(--sans)}
+details{border:2px solid var(--k);margin:0 0 14px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;min-height:78px;padding:0 22px 0 0}
 summary::-webkit-details-marker{display:none}
-summary:focus-visible{outline:none;box-shadow:0 0 0 3px var(--o-soft)}
-summary:hover{background:var(--o-vsoft)}
-summary .t{flex:1;min-width:0}
-summary h2{font:700 16px/1.35 var(--h);margin:0}
-summary .d{display:block;font-size:13.5px;color:var(--grey);margin-top:2px}
-summary .n{font:500 12px var(--m);color:var(--grey)}
-summary .need{font:500 11px var(--m);color:var(--grey);white-space:nowrap}
-summary::after{content:"";width:9px;height:9px;flex:none;border-right:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(45deg);margin:-4px 4px 0 2px;transition:transform .2s}
-details[open]>summary::after{transform:rotate(225deg);margin-top:5px}
-.in{padding:6px 22px 18px}
-.grp{border:0;padding:0;margin:0 0 16px;background:none;border-radius:0}
-.grp legend{float:none;font:700 14px/1.4 var(--b);text-transform:none;letter-spacing:0;color:var(--dark);margin:0 0 6px}
-.c3{grid-template-columns:1fr 1fr 1fr}
-.next{background:#fff;color:var(--dark);border:1px solid var(--dark);box-shadow:none;font-size:14px;padding:10px 18px;min-height:44px}
-.next:hover{box-shadow:none;background:var(--o-vsoft);transform:none}
-.consent{margin-top:18px}
-@media(max-width:620px){.c3{grid-template-columns:1fr}summary{padding:14px 16px}.in{padding:4px 16px 16px}}</style></head><body><div class="page">
-<header><a href="https://resources.aieutics.com/"><img src="../interest-map/aieutics-logo.svg" alt="Aieutics resources"></a><span class="mono">Interest Map · Competition Map</span></header>
+summary .n{align-self:stretch;flex:0 0 60px;display:flex;align-items:center;justify-content:center;background:var(--k);color:var(--w);font:700 22px var(--serif)}
+details[open]>summary .n{background:var(--o);color:var(--k)}
+summary:hover .n{background:var(--o);color:var(--k)}
+details[open]>summary{border-bottom:2px solid var(--k)}
+summary:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+summary .t{flex:1;min-width:0;padding:12px 0}summary h2{font-size:21px;line-height:1.3}
+summary .d{display:block;font-size:15px;margin-top:2px}
+summary .need{font-size:15px;font-weight:700;white-space:nowrap}
+summary::after{content:"+";font:700 28px/1 var(--sans);width:20px;text-align:center;flex:none}
+details[open]>summary::after{content:"\2212"}
+.in{padding:26px 24px 26px}
+.row,.checks{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.row>*,.checks>*{min-width:0}
+.f{margin:0 0 22px}
+label.l,.grp legend{display:block;font-weight:700;font-size:17px;line-height:1.4;margin:0 0 7px;padding:0}
+label .opt{margin-left:8px;font-weight:400;font-size:15px}
+.hint{display:block;font-size:15px;margin:-4px 0 8px}
+input[type=text],input[type=email],input[type=tel],input[type=url],textarea,select{width:100%;font:17px/1.4 var(--sans);color:var(--k);background:var(--w);border:2px solid var(--k);border-radius:0;padding:12px 14px;min-height:52px}
+select{-webkit-appearance:none;appearance:none;padding-right:44px;background:var(--w) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23101010' stroke-width='2.4'/%3E%3C/svg%3E") right 16px center no-repeat}
+::placeholder{color:var(--k);opacity:.62}
+textarea{display:block;min-height:104px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:4px solid var(--o);outline-offset:0}
+.grp{border:0;padding:0;margin:0 0 26px;min-width:0}
+.checks{gap:10px}.c3{grid-template-columns:1fr 1fr 1fr}
+.checks label{display:flex;gap:12px;align-items:center;border:2px solid var(--k);padding:12px 14px;min-height:56px;font-size:16px;line-height:1.4;cursor:pointer}
+.checks label:hover{box-shadow:inset 0 0 0 2px var(--k)}
+.checks label:has(input:checked){background:var(--o);font-weight:700}
+.checks label:has(input:focus-visible){outline:3px solid var(--k);outline-offset:3px}
+.checks input,.consent input{-webkit-appearance:none;appearance:none;flex:none;width:22px;height:22px;margin:0;border:2px solid var(--k);background:var(--w);cursor:pointer}
+.checks input{border-radius:50%}.checks input:focus{outline:none}
+.checks input:checked{background:radial-gradient(circle,var(--k) 0 5px,var(--w) 5.6px)}
+.consent{display:flex;gap:14px;align-items:flex-start;font-size:16px;margin:26px 0 24px;cursor:pointer}
+.consent input{margin-top:2px;width:26px;height:26px}
+.consent input:checked{background:var(--o) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='13'%3E%3Cpath d='M1.5 6.5l4.5 4.5 8.5-9.5' fill='none' stroke='%23101010' stroke-width='3'/%3E%3C/svg%3E") center no-repeat}
+.consent input:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+button{font:700 18px var(--sans);min-height:60px;padding:14px 30px;border:2px solid var(--k);border-radius:0;background:var(--k);color:var(--w);cursor:pointer;transition:background .12s,color .12s}
+button:hover{background:var(--o);color:var(--k)}
+button[disabled]{background:var(--w);color:var(--k);border-style:dashed;cursor:wait}
+#send{min-width:260px}
+.next{background:var(--w);color:var(--k);min-height:52px;font-size:17px;padding:10px 26px}
+.next:hover{background:var(--k);color:var(--w)}
+/* errors: words on an orange strip, with a thick edge on the field */
+.ferr,.err{background:var(--o);color:var(--k);font-weight:700;font-size:16px;line-height:1.4;padding:8px 14px}
+.ferr{display:block}.ferr[hidden],.err[hidden]{display:none}.err{margin-top:18px}
+input.bad{border-left-width:10px}
+.hp{position:absolute;left:-9999px}
+.done{display:none;margin:auto 0}
+.done .mono{display:inline-block;background:var(--o);padding:4px 12px}
+.done h2{font-size:clamp(32px,4vw,56px);line-height:1.1;letter-spacing:-.03em;margin:8px 0 20px}.done p:last-child{font-size:19px;max-width:560px}
+footer{margin-top:auto;padding:48px 0 26px;display:flex;justify-content:space-between;gap:16px}
+@media(max-width:900px){
+.page{display:block;background:none}.side{position:static;height:auto;min-height:0;padding:22px 22px 30px;background:var(--o)}
+h1{font-size:clamp(34px,10vw,48px);margin:28px 0 12px}.lede{max-width:560px}
+.main{padding:24px 22px 0;min-height:60vh}footer{padding-top:40px}.done{margin:24px 0}}
+@media(max-width:620px){.row,.checks,.c3{grid-template-columns:1fr}.in{padding:22px 16px}
+header{gap:12px}header{gap:6px}header .mono{font-size:clamp(12px,3.6vw,15px);padding:4px 8px;white-space:nowrap}
+summary{gap:12px;padding-right:14px;min-height:72px}summary .n{flex-basis:46px}summary h2{font-size:19px}summary .need{font-size:14px}
+button,.next{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="page">
+<div class="side"><header><a href="https://resources.aieutics.com/"><img src="../interest-map/aieutics-logo.svg" alt="Aieutics resources"></a><span class="mono">Interest Map · Competition Map</span></header>
 <div id="intro"><h1>Briefing form</h1>
-<p class="lede">Three short boxes to help me prepare for our first conversation. <b>I reply by email to set up a 30-minute call</b>, where we agree your brief and choose the report that suits you.</p></div>
-<form id="enq" novalidate>
+<p class="lede">Three short boxes to help me prepare for our first conversation. <b>I reply by email to set up a 30-minute call</b>, where we agree your brief and choose the report that suits you.</p></div></div>
+<main class="main"><form id="enq" novalidate>
 <details open><summary><span class="n">1</span><span class="t"><h2>About you</h2><span class="d">Your name and how to reach you</span></span><span class="need">required</span></summary><div class="in"><div class="row"><div class="f"><label class="l" for="name">Your name<span class="opt">required</span></label><input type="text" id="name" name="name" required autocomplete="name"></div><div class="f"><label class="l" for="email">Email<span class="opt">required</span></label><input type="email" id="email" name="email" required autocomplete="email" spellcheck="false"><span class="ferr" id="email-err" hidden></span></div></div><div class="row"><div class="f"><label class="l" for="business">Business name<span class="opt">required</span></label><input type="text" id="business" name="business" required autocomplete="organization"></div><div class="f"><label class="l" for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="07700 900123 or +44 …"><span class="ferr" id="phone-err" hidden></span></div></div><div class="row"><div class="f"><label class="l" for="source">How you heard about me</label><select id="source" name="source"><option value="">Choose one</option><option>A recommendation</option><option>Google search</option><option>Instagram or Facebook</option><option>LinkedIn</option><option>An event</option><option>Other</option></select></div><div class="f"><label class="l" for="referrer">Name of the person who recommended me</label><input type="text" id="referrer" name="referrer" autocomplete="off" placeholder="If someone did"></div></div><button type="button" class="next">Continue</button></div></details>
 <details><summary><span class="n">2</span><span class="t"><h2>Your business</h2><span class="d">What you offer, where, and your main pages</span></span><span class="need">required</span></summary><div class="in"><div class="f"><label class="l" for="offer">What you offer<span class="opt">required</span></label><span class="hint" id="offer-h">Your main services, events or products, in the words you use today.</span><textarea id="offer" name="offer" aria-describedby="offer-h" required></textarea></div><div class="f"><label class="l" for="area">Where you work or want to reach people<span class="opt">required</span></label><span class="hint" id="area-h">Towns, cities or areas, or online.</span><input type="text" id="area" name="area" aria-describedby="area-h" required></div><div class="f"><label class="l" for="pages">Your website and social pages</label><span class="hint" id="pages-h">Links or names. The ones you use most are enough.</span><textarea id="pages" name="pages" aria-describedby="pages-h"></textarea></div><button type="button" class="next">Continue</button></div></details>
 <details><summary><span class="n">3</span><span class="t"><h2>What you would like to know</h2><span class="d">The report you are interested in, and your main question</span></span><span class="need">optional</span></summary><div class="in"><fieldset class="grp"><legend>Which report are you interested in?</legend><div class="checks "><label><input type="radio" name="report" value="Interest Map: what people search for on Google">Interest Map: what people search for on Google</label><label><input type="radio" name="report" value="Competition Map: what competitors advertise on Facebook and Instagram">Competition Map: what competitors advertise on Facebook and Instagram</label><label><input type="radio" name="report" value="Both">Both</label><label><input type="radio" name="report" value="Not sure yet">Not sure yet</label></div></fieldset><fieldset class="grp"><legend>Do you advertise on Facebook or Instagram?</legend><div class="checks c3"><label><input type="radio" name="ads_status" value="Yes, now">Yes, now</label><label><input type="radio" name="ads_status" value="In the past">In the past</label><label><input type="radio" name="ads_status" value="Not yet">Not yet</label></div></fieldset><div class="f"><label class="l" for="question">What would you most like to find out or decide?</label><span class="hint" id="question-h">Example: what to call a new class, or where to advertise first.</span><textarea id="question" name="question" aria-describedby="question-h"></textarea></div><div class="f"><label class="l" for="timing">When you would like it</label><select id="timing" name="timing"><option value="">Choose one</option><option>Within a month</option><option>In one to three months</option><option>Just exploring</option></select></div></div></details>
@@ -78,9 +97,9 @@ details[open]>summary::after{transform:rotate(225deg);margin-top:5px}
 <button type="submit" id="send">Send</button>
 <p class="err" id="err" role="alert" hidden></p>
 </form>
-<div class="done" id="done" role="status"><p class="mono" style="margin:0 0 8px">Received</p><h2>Thank you. I will reply by email.</h2>
-<p style="margin:0">I will suggest times for a 30-minute call to agree your brief and choose the report that suits you. If you think of anything else, reply to that email.</p></div>
-<footer><span class="mono">Prepared by Aieutics · London</span><span class="mono"><a href="https://aieutics.com" style="color:inherit;text-decoration:none">aieutics.com</a></span></footer>
+<div class="done" id="done" role="status"><p class="mono">Received</p><h2>Thank you. I will reply by email.</h2>
+<p>I will suggest times for a 30-minute call to agree your brief and choose the report that suits you. If you think of anything else, reply to that email.</p></div>
+<footer><span class="mono">Prepared by Aieutics · London</span><span class="mono"><a href="https://aieutics.com" style="color:inherit;text-decoration:none">aieutics.com</a></span></footer></main>
 </div><script>
 // Vercel function in landing-pages/interest-map/api/enquiry.js; it emails each form to Aieutics.
 const ENDPOINT = "https://aieutics-interest-map.vercel.app/api/enquiry";
