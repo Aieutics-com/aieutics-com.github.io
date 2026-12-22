@@ -11,6 +11,7 @@ const Count = (() => {
   };
   let running = false;
   return {
+    game(x) { send({ p: `${x}-${TOOL}-game`, e: "true" }); },
     visit() { send({ p: "/switchAI/" }); },
     start() { if (running) return; running = true; send({ p: `start-${TOOL}`, e: "true" }); },
     finish() { if (!running) return; running = false; send({ p: `finish-${TOOL}`, e: "true" }); }
