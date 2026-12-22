@@ -1,4 +1,4 @@
-/* AI Switch Check: the rules. 2 = fits, 1 = fits if, 0 = ruled out. An unknown counts as a no.
+/* AI Switch: the rules. 2 = fits, 1 = fits if, 0 = ruled out. An unknown counts as a no.
    test/check.sh compares every answer combination with test/rules_reference.py. */
 (function (root) {
 const SETUPS = ["stay_fix","biz_plan","eu_app","private_app","eu_host","local"];
